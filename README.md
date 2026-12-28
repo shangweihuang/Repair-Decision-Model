@@ -4,6 +4,8 @@ Lightweight models for repair decision support
 
 Can a small, locally run model anticipate a technician's next action and revise a diagnosis as new evidence arrives? This project studies how to represent a repair as a sequence of observations, actions and test results.
 
+The [design principles](docs/design-principles.md) explore how a local model could learn from completed repairs and how to measure whether technicians need less expert help over time.
+
 ## Two prediction tasks
 
 | Task | Evidence available to the model | Evaluation target |
