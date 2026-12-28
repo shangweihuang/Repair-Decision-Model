@@ -1,0 +1,15 @@
+case,split,observation,label
+toy-01,train,Link drops. Cable reseated. Link restored.,0
+toy-02,train,Link drops. Cable reseated. Link still drops.,1
+toy-03,train,No signal. Cable reseated. Signal restored.,0
+toy-04,train,No signal. Cable reseated. Still no signal.,1
+toy-05,train,Link drops. Cable checked. Link restored.,0
+toy-06,train,Link drops. Cable checked. Link still drops.,1
+toy-07,train,No signal. Cable checked. Signal restored.,0
+toy-08,train,No signal. Cable checked. Still no signal.,1
+toy-09,train,Port offline. Cable checked. Link restored.,0
+toy-10,train,Port offline. Cable checked. Still no signal.,1
+toy-11,train,Port offline. Cable reseated. Signal restored.,0
+toy-12,train,Port offline. Cable reseated. Link still drops.,1
+demo-A,demo,Intermittent connection. Cable reseated. Link restored.,0
+demo-B,demo,Intermittent connection. Cable reseated. Link still drops.,1

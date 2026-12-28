@@ -1,0 +1,10 @@
+# Only the example code and synthetic fixtures belong in this directory.
+*
+!.gitignore
+!README.md
+!predict.py
+!train.py
+!test_demo.py
+!requirements.txt
+!synthetic.csv
+!synthetic_model.json
